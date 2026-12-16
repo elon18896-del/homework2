@@ -1,5 +1,4 @@
-// Name: ________  ID: ________
-// Name: ________  ID: ________
+//Alon Shnaiderman 213091473, Elon Sahalo 316143924
 package XO;
 
 import java.util.Scanner;

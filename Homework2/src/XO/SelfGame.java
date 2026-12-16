@@ -1,5 +1,4 @@
-// Name: ________  ID: ________
-// Name: ________  ID: ________
+//Alon Shnaiderman 213091473, Elon Sahalo 316143924
 package XO;
 
 // Version 1: both players are independent threads
